@@ -1,0 +1,60 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Environment files
+.env
+.env.backup
+.env.production
+.env.local
+.env.*.local
+
+# Build artifacts
+/public/build
+/public/hot
+/public/storage
+
+# Storage
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Database
+*.sqlite
+*.sqlite-journal
+database.sqlite
+
+# Testing
+/.phpunit.cache
+.phpunit.result.cache
+/coverage
+
+# IDE and Editor files
+/.fleet
+/.idea
+/.vscode
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+*.log
+
+# Laravel specific
+Homestead.json
+Homestead.yaml
+auth.json
+.vagrant
+
+# Composer
+composer.phar
+
+# Node
+package-lock.json.bak
