@@ -1,9 +1,10 @@
-# 🚀 Smart Hire
+# 📝 Blog Project
 
-**An AI-Powered Recruitment and Workforce Management System**
+**A Full-Stack Blog Application with React & Laravel**
 
-[![MERN Stack](https://img.shields.io/badge/Stack-MERN-green.svg)](https://www.mongodb.com/mern-stack)
-[![AI Powered](https://img.shields.io/badge/AI-Powered-blue.svg)](https://openai.com/)
+[![React](https://img.shields.io/badge/React-19.1.1-blue.svg)](https://reactjs.org/)
+[![Laravel](https://img.shields.io/badge/Laravel-10.x-red.svg)](https://laravel.com/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.1-38B2AC.svg)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---
@@ -16,135 +17,116 @@
 - [Key Features](#key-features)
 - [Tech Stack](#tech-stack)
 - [Getting Started](#getting-started)
-- [Usage](#usage)
+- [API Endpoints](#api-endpoints)
 - [Project Structure](#project-structure)
 - [Contributing](#contributing)
-- [Team](#team)
 - [License](#license)
+- [Contact](#contact)
 
 ---
 
 ## 🎯 About the Project
 
-**Smart Hire** is an intelligent web-based platform that transforms how organizations handle recruitment and employee management. By leveraging artificial intelligence and modern web technologies, Smart Hire automates the entire hiring process—from job posting to candidate evaluation—while providing comprehensive HR management tools for day-to-day operations.
+**Blog Project** is a modern, full-stack blogging platform that allows users to create, publish, and manage blog posts with rich text content and images. Built with a **React** frontend and **Laravel** backend, this application demonstrates a clean separation of concerns with a RESTful API architecture.
 
-The system combines **AI-driven recruitment** with a complete **Human Resource Management System (HRMS)**, offering a unified solution for modern enterprises looking to streamline their workforce operations.
+The platform provides an intuitive interface for content creation with a WYSIWYG editor, image uploads, and a responsive design that works seamlessly across all devices.
 
 ---
 
 ## ❓ Problem Statement
 
-Organizations today face several critical challenges in recruitment and HR management:
+Traditional blogging platforms often suffer from several issues:
 
-### Recruitment Challenges
-- **Time-Consuming Hiring Process**: Manual screening of hundreds of resumes and conducting interviews takes weeks
-- **Inconsistent Evaluation**: Different interviewers may assess candidates differently, leading to biased decisions
-- **Resource Intensive**: HR teams spend countless hours on repetitive tasks like scheduling, question preparation, and candidate communication
-- **Limited Scalability**: Traditional methods can't efficiently handle high-volume hiring
+### Content Management Challenges
+- **Complex Interfaces**: Many blogging platforms have cluttered, difficult-to-navigate interfaces
+- **Limited Customization**: Restricted design options and inflexible layouts
+- **Poor Performance**: Slow loading times and heavy frameworks
+- **Difficult Setup**: Complicated installation and configuration processes
 
-### HR Management Challenges
-- **Fragmented Systems**: Organizations use multiple disconnected tools for attendance, payroll, performance tracking, and document management
-- **Manual Data Entry**: Prone to errors and time wastage
-- **Lack of Real-Time Insights**: Difficulty in tracking employee performance and organizational metrics
-- **Poor Employee Experience**: Employees struggle with accessing their information, tasks, and policies
+### Developer Challenges
+- **Monolithic Architecture**: Tightly coupled frontend and backend make maintenance difficult
+- **Scalability Issues**: Hard to scale individual components independently
+- **Limited API Access**: Difficult to integrate with other applications
+- **Outdated Technologies**: Many platforms use legacy tech stacks
 
 ---
 
 ## 💡 Solution
 
-Smart Hire addresses these challenges by providing an **all-in-one AI-powered platform** that:
+This Blog Project addresses these challenges by providing a **modern, decoupled architecture**:
 
-### For Recruitment
-✅ **Automates Interview Process**: AI generates job-specific questions and conducts voice-based interviews  
-✅ **Eliminates Bias**: Standardized AI evaluation ensures fair assessment of all candidates  
-✅ **Saves Time**: Reduces hiring time from weeks to days with automated screening and evaluation  
-✅ **Scales Effortlessly**: Handle hundreds of candidates simultaneously with AI interviewers  
-✅ **Provides Insights**: AI-generated summaries help HR make data-driven hiring decisions
+### For Content Creators
+✅ **Simple Interface**: Clean, intuitive UI for creating and managing blog posts  
+✅ **Rich Text Editor**: WYSIWYG editor for formatting content without HTML knowledge  
+✅ **Image Support**: Easy image uploads with automatic storage management  
+✅ **Responsive Design**: Beautiful layouts that work on desktop, tablet, and mobile  
+✅ **Fast Performance**: Optimized React frontend with Vite for lightning-fast load times
 
-### For HR Management
-✅ **Unified Platform**: Single system for attendance, payroll, performance, tasks, and documents  
-✅ **Automation**: Automatic attendance tracking, salary calculations, and report generation  
-✅ **Real-Time Analytics**: Live dashboards for monitoring organizational metrics  
-✅ **Employee Self-Service**: Employees can access their information, submit documents, and track tasks independently  
-✅ **SaaS Model**: Flexible subscription plans suitable for businesses of all sizes
+### For Developers
+✅ **Decoupled Architecture**: Separate frontend and backend for independent development and deployment  
+✅ **RESTful API**: Clean API design for easy integration and extensibility  
+✅ **Modern Stack**: Latest versions of React, Laravel, and TailwindCSS  
+✅ **Easy Setup**: Simple installation process with clear documentation  
+✅ **Scalable Design**: Microservices-ready architecture for future growth
 
 ---
 
 ## ✨ Key Features
 
-### 🤖 AI-Powered Recruitment
+### 📄 Blog Management
 
 | Feature | Description |
 |---------|-------------|
-| **Smart Job Descriptions** | AI generates comprehensive job descriptions based on role requirements |
-| **Intelligent Question Generation** | Context-aware interview questions tailored to each position |
-| **Voice-Based AI Interviews** | Real-time conversational interviews with speech recognition |
-| **Automated Evaluation** | AI analyzes responses and generates candidate summaries |
-| **Resume Matching** | AI-powered matching between candidate profiles and job requirements |
-| **Interview Recording** | Save and review interview sessions for compliance and analysis |
+| **Create Blog Posts** | Write and publish blog posts with title, author, description, and images |
+| **Rich Text Editor** | WYSIWYG editor for formatting content with ease |
+| **Image Uploads** | Upload and manage blog post images with automatic storage |
+| **View All Blogs** | Browse all published blog posts in reverse chronological order |
+| **Short Descriptions** | Add concise summaries for better content preview |
+| **Author Attribution** | Track and display blog post authors |
 
-### 👥 Complete HRMS
+### 🎨 User Interface
 
-| Feature | Description |
-|---------|-------------|
-| **Employee Management** | Complete lifecycle management from onboarding to exit |
-| **Attendance Tracking** | Automated check-in/check-out with real-time monitoring |
-| **Payroll Management** | Automatic salary calculation, deductions, and payment processing |
-| **Performance Tracking** | Monitor KPIs, goals, and employee performance metrics |
-| **Task Management** | Assign, track, and manage tasks across teams |
-| **Document Storage** | Centralized repository for employee documents and files |
-| **Policy Management** | Publish and manage company policies, announcements, and guidelines |
+- **Modern Design**: Clean, professional interface built with TailwindCSS
+- **Responsive Layout**: Seamless experience across all device sizes
+- **Fast Navigation**: Client-side routing with React Router for instant page transitions
+- **Optimized Performance**: Vite-powered build system for rapid development and production builds
 
-### 🎛️ Role-Based Access
+### 🔧 Technical Features
 
-- **Admin Dashboard**: Full system control, user management, analytics, and configuration
-- **HR Dashboard**: Recruitment pipeline, employee management, and HR operations
-- **Employee Dashboard**: Personal information, tasks, attendance, salary, and documents
-
-### 💳 SaaS Features
-
-- Multi-tier subscription plans (Basic, Professional, Enterprise)
-- Secure payment processing via Stripe
-- Usage analytics and billing management
-- Organization-level account management
+- **RESTful API**: Well-structured API endpoints for blog operations
+- **Image Storage**: Laravel's file storage system for secure image management
+- **Validation**: Server-side validation for data integrity
+- **CORS Support**: Configured for cross-origin requests
+- **JSON Responses**: Consistent API response format
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-- **React.js** - Modern, component-based UI framework
-- **React Router** - Client-side routing
-- **Axios** - HTTP client for API communication
-- **Material-UI / Tailwind CSS** - Responsive UI components
+
+| Technology | Version | Purpose |
+|------------|---------|---------|
+| **React** | 19.1.1 | UI library for building interactive interfaces |
+| **React Router DOM** | 7.8.2 | Client-side routing and navigation |
+| **TailwindCSS** | 4.1.13 | Utility-first CSS framework for styling |
+| **Vite** | 7.1.2 | Fast build tool and development server |
+| **React Simple WYSIWYG** | 3.4.1 | Rich text editor component |
 
 ### Backend
-- **Node.js** - JavaScript runtime for server-side logic
-- **Express.js** - Fast, minimalist web framework
-- **Socket.io** - Real-time bidirectional communication
-- **Mediasoup** - WebRTC media server for voice streaming
 
-### Database
-- **MongoDB Atlas** - Cloud-hosted NoSQL database
-- **Mongoose** - Elegant MongoDB object modeling
+| Technology | Version | Purpose |
+|------------|---------|---------|
+| **Laravel** | 10.x | PHP framework for robust backend API |
+| **PHP** | 8.1+ | Server-side programming language |
+| **Laravel Sanctum** | 3.3 | API authentication (ready for future use) |
+| **Guzzle HTTP** | 7.2 | HTTP client for external API requests |
 
-### AI & Voice Processing
-- **Groq / OpenAI API** - AI question generation and interview analysis
-- **Whisper / AssemblyAI** - Speech-to-text conversion
-- **eSpeakNG / TTS API** - Text-to-speech synthesis
-- **Tesseract.js** - OCR for resume parsing
+### Development Tools
 
-### Security & Authentication
-- **JWT** - Secure token-based authentication
-- **Bcrypt** - Password hashing and encryption
-
-### Payment Integration
-- **Stripe API** - Subscription and payment processing
-
-### Additional Tools
-- **Multer** - File upload handling
-- **Nodemailer** - Email notifications
-- **Dotenv** - Environment configuration
+- **ESLint** - Code linting and quality assurance
+- **Composer** - PHP dependency management
+- **npm** - JavaScript package management
 
 ---
 
@@ -154,146 +136,214 @@ Smart Hire addresses these challenges by providing an **all-in-one AI-powered pl
 
 Before you begin, ensure you have the following installed:
 
-- **Node.js** (v18 or higher) - [Download](https://nodejs.org/)
-- **npm** or **yarn** - Package manager
-- **MongoDB Atlas** account - [Sign up](https://www.mongodb.com/cloud/atlas)
+- **PHP** (8.1 or higher) - [Download](https://www.php.net/downloads)
+- **Composer** - [Download](https://getcomposer.org/)
+- **Node.js** (18 or higher) - [Download](https://nodejs.org/)
+- **MySQL** or **PostgreSQL** - Database server
 - **Git** - Version control
 
 ### Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Adnan-Asad1/Smart-Hire-.git
-   cd Smart-Hire-
-   ```
+#### 1. Clone the Repository
 
-2. **Backend Setup**
-   ```bash
-   cd backend
-   npm install
-   
-   # Create environment file
-   cp .env.example .env
-   # Edit .env with your configuration
-   
-   npm start
-   ```
-
-3. **Frontend Setup**
-   ```bash
-   cd frontend
-   npm install
-   
-   # Create environment file
-   cp .env.example .env
-   # Edit .env with your API endpoint
-   
-   npm start
-   ```
-
-### Environment Configuration
-
-#### Backend `.env`
-```env
-PORT=5000
-MONGODB_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret_key
-GROQ_API_KEY=your_groq_api_key
-OPENAI_API_KEY=your_openai_api_key
-ASSEMBLYAI_API_KEY=your_assemblyai_api_key
-STRIPE_SECRET_KEY=your_stripe_secret_key
-EMAIL_USER=your_email@example.com
-EMAIL_PASSWORD=your_email_password
+```bash
+git clone https://github.com/Adnan-Asad1/Blog-Project.git
+cd Blog-Project
 ```
 
-#### Frontend `.env`
-```env
-REACT_APP_API_URL=http://localhost:5000
-REACT_APP_STRIPE_PUBLIC_KEY=your_stripe_public_key
+#### 2. Backend Setup (Laravel)
+
+```bash
+# Navigate to backend directory
+cd Blog-Bekend
+
+# Install PHP dependencies
+composer install
+
+# Create environment file
+cp .env.example .env
+
+# Generate application key
+php artisan key:generate
+
+# Configure your database in .env file
+# DB_CONNECTION=mysql
+# DB_HOST=127.0.0.1
+# DB_PORT=3306
+# DB_DATABASE=blog_db
+# DB_USERNAME=your_username
+# DB_PASSWORD=your_password
+
+# Run database migrations
+php artisan migrate
+
+# Create storage link for images
+php artisan storage:link
+
+# Start the Laravel development server
+php artisan serve
 ```
+
+The backend API will be available at `http://localhost:8000`
+
+#### 3. Frontend Setup (React)
+
+```bash
+# Navigate to frontend directory (from project root)
+cd blog-frontend
+
+# Install dependencies
+npm install
+
+# Create environment file
+cp .env.example .env
+
+# Configure API endpoint in .env
+# VITE_API_URL=http://localhost:8000/api
+
+# Start the development server
+npm run dev
+```
+
+The frontend will be available at `http://localhost:5173`
 
 ---
 
-## 💻 Usage
+## 📡 API Endpoints
 
-### For HR Professionals
+### Blog Endpoints
 
-1. **Post a Job**
-   - Create job posting with requirements
-   - AI generates job description automatically
-   - Set interview parameters
+| Method | Endpoint | Description | Request Body |
+|--------|----------|-------------|--------------|
+| `GET` | `/api/AllBlog` | Fetch all blog posts | - |
+| `POST` | `/api/Blog` | Create a new blog post | `title`, `author`, `description`, `shortDesc`, `image` (file) |
 
-2. **Conduct AI Interviews**
-   - AI generates relevant interview questions
-   - Candidates complete voice-based interviews
-   - System records and transcribes responses
+### Request Examples
 
-3. **Review Candidates**
-   - Access AI-generated candidate summaries
-   - Compare evaluation scores
-   - Make data-driven hiring decisions
+#### Get All Blogs
 
-4. **Manage Employees**
-   - Onboard new hires
-   - Track attendance and performance
-   - Process payroll and manage documents
+```bash
+GET http://localhost:8000/api/AllBlog
+```
 
-### For Administrators
+**Response:**
+```json
+{
+  "success": true,
+  "message": "Blogs fetched successfully!",
+  "data": [
+    {
+      "id": 1,
+      "title": "My First Blog Post",
+      "author": "John Doe",
+      "shortDesc": "A brief introduction to my blog",
+      "description": "<p>Full blog content here...</p>",
+      "image": "blogs/image.jpg",
+      "created_at": "2024-01-15T10:30:00.000000Z",
+      "updated_at": "2024-01-15T10:30:00.000000Z"
+    }
+  ]
+}
+```
 
-1. **System Configuration**
-   - Manage user roles and permissions
-   - Configure organizational settings
-   - Set up subscription plans
+#### Create a Blog Post
 
-2. **Analytics & Reporting**
-   - Monitor recruitment metrics
-   - Track HR operations
-   - Generate custom reports
+```bash
+POST http://localhost:8000/api/Blog
+Content-Type: multipart/form-data
 
-### For Employees
+{
+  "title": "My New Blog Post",
+  "author": "Jane Smith",
+  "shortDesc": "A quick summary",
+  "description": "<p>Full blog content with HTML formatting</p>",
+  "image": [file upload]
+}
+```
 
-1. **Personal Dashboard**
-   - View personal information
-   - Track assigned tasks
-   - Monitor attendance records
-
-2. **Self-Service**
-   - Submit documents
-   - View salary slips
-   - Access company policies
+**Response:**
+```json
+{
+  "success": true,
+  "message": "Blog created successfully!",
+  "data": {
+    "id": 2,
+    "title": "My New Blog Post",
+    "author": "Jane Smith",
+    "shortDesc": "A quick summary",
+    "description": "<p>Full blog content with HTML formatting</p>",
+    "image": "blogs/xyz123.jpg",
+    "created_at": "2024-01-16T14:20:00.000000Z",
+    "updated_at": "2024-01-16T14:20:00.000000Z"
+  }
+}
+```
 
 ---
 
 ## 📁 Project Structure
 
 ```
-Smart-Hire/
-├── backend/
-│   ├── config/          # Database and API configurations
-│   ├── controllers/     # Request handlers
-│   ├── models/          # Database schemas
-│   ├── routes/          # API endpoints
-│   ├── middleware/      # Authentication, validation
-│   ├── services/        # AI and external services
-│   ├── utils/           # Helper functions
-│   └── server.js        # Application entry point
+Blog-Project/
 │
-├── frontend/
-│   ├── public/          # Static assets
+├── Blog-Bekend/                 # Laravel Backend
+│   ├── app/
+│   │   ├── Http/
+│   │   │   └── Controllers/
+│   │   │       └── BlogController.php    # Blog API logic
+│   │   └── Models/
+│   │       └── Blog.php                  # Blog model
+│   ├── database/
+│   │   └── migrations/                   # Database migrations
+│   ├── routes/
+│   │   ├── api.php                       # API routes
+│   │   └── web.php                       # Web routes
+│   ├── storage/
+│   │   └── app/
+│   │       └── public/
+│   │           └── blogs/                # Uploaded images
+│   ├── .env.example                      # Environment template
+│   ├── composer.json                     # PHP dependencies
+│   └── artisan                           # Laravel CLI
+│
+├── blog-frontend/               # React Frontend
 │   ├── src/
-│   │   ├── components/  # Reusable UI components
-│   │   ├── pages/       # Page components
-│   │   ├── services/    # API integration
-│   │   ├── context/     # State management
-│   │   ├── utils/       # Utility functions
-│   │   └── App.js       # Root component
-│   └── package.json
+│   │   ├── assets/                       # Static assets
+│   │   ├── App.jsx                       # Main app component
+│   │   ├── main.jsx                      # Entry point
+│   │   ├── App.css                       # Component styles
+│   │   └── index.css                     # Global styles
+│   ├── public/                           # Public assets
+│   ├── .env.example                      # Environment template
+│   ├── package.json                      # JavaScript dependencies
+│   ├── vite.config.js                    # Vite configuration
+│   └── tailwind.config.js                # TailwindCSS configuration
 │
-├── docs/                # Documentation
-├── .gitignore
-├── README.md
-└── LICENSE
+└── README.md                    # Project documentation
 ```
+
+---
+
+## 🎨 Usage
+
+### Creating a Blog Post
+
+1. **Navigate to Create Page**: Open the blog creation interface
+2. **Fill in Details**:
+   - Enter a compelling title (minimum 5 characters)
+   - Add author name (minimum 3 characters)
+   - Write a short description for preview
+   - Use the WYSIWYG editor for the main content
+   - Upload a featured image (optional)
+3. **Submit**: Click the submit button to publish
+4. **View**: Your blog post will appear in the blog list
+
+### Viewing Blog Posts
+
+1. **Browse All Posts**: Navigate to the blog listing page
+2. **Read Content**: Click on any blog post to read the full content
+3. **See Images**: View uploaded images within blog posts
+4. **Author Info**: Check who wrote each post
 
 ---
 
@@ -307,22 +357,28 @@ Contributions are welcome! Here's how you can help:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-Please ensure your code follows the existing style and includes appropriate tests.
+### Contribution Guidelines
+
+- Follow PSR-12 coding standards for PHP
+- Use ESLint rules for JavaScript/React
+- Write clear, descriptive commit messages
+- Add comments for complex logic
+- Test your changes before submitting
 
 ---
 
-## 👥 Team
+## 🔮 Future Enhancements
 
-Developed by students from the **University of Gujrat**:
-
-| Name | Role |
-|------|------|
-| **Adnan Asad** | Backend Development (Admin & Employee), Database, Testing & Deployment |
-| **Shiraz Nadeem** | Backend Development (HR), AI Integration, API Development |
-| **Abdul Rehman** | Frontend Development, UI/UX Design, Dashboard Implementation |
-
-**Supervisor**: Mr. Zafar Mehmood Khatak  
-**Institution**: Department of Computer Science, University of Gujrat, Pakistan
+- [ ] User authentication and authorization
+- [ ] Blog post editing and deletion
+- [ ] Categories and tags
+- [ ] Search functionality
+- [ ] Comments system
+- [ ] Like/reaction system
+- [ ] Social media sharing
+- [ ] SEO optimization
+- [ ] Admin dashboard
+- [ ] Draft and publish workflow
 
 ---
 
@@ -336,7 +392,16 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Adnan Asad** - [GitHub Profile](https://github.com/Adnan-Asad1)
 
-**Project Repository**: [https://github.com/Adnan-Asad1/Smart-Hire-](https://github.com/Adnan-Asad1/Smart-Hire-.git)
+**Project Repository**: [https://github.com/Adnan-Asad1/Blog-Project](https://github.com/Adnan-Asad1/Blog-Project.git)
+
+---
+
+## 🙏 Acknowledgments
+
+- [Laravel Documentation](https://laravel.com/docs)
+- [React Documentation](https://react.dev/)
+- [TailwindCSS](https://tailwindcss.com/)
+- [Vite](https://vitejs.dev/)
 
 ---
 
@@ -344,6 +409,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ Star this repository if you find it helpful!**
 
-Made with ❤️ by the Smart Hire Team
+Made with ❤️ by Adnan Asad
 
 </div>
